@@ -18,10 +18,11 @@
      &    libxs_timer_tick,                                             &
      &    libxs_timer_duration,                                         &
      &    libxs_init, libxs_finalize,                                   &
-     &    C_LOC, C_INT, C_DOUBLE, C_SIZEOF,                             &
+     &    C_LOC, C_INT, C_DOUBLE,                                       &
      &    C_PTR, C_NULL_PTR
 !$      USE :: OMP_LIB, ONLY: omp_get_thread_num,                       &
 !$   &    omp_get_num_threads
+        USE, INTRINSIC :: ISO_C_BINDING, ONLY: C_SIZEOF
         IMPLICIT NONE
 
         INTEGER, PARAMETER :: T = KIND(0D0)
