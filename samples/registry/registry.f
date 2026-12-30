@@ -14,7 +14,7 @@
       PROGRAM registry
         USE, INTRINSIC :: ISO_C_BINDING, ONLY: C_SIZEOF
         USE :: LIBXS, ONLY: C_PTR, C_INT, C_DOUBLE,                     &
-     &    C_SIZE_T, C_LOC, C_ASSOCIATED,                      &
+     &    C_SIZE_T, C_LOC,           C_ASSOCIATED,                      &
      &    libxs_init, libxs_finalize, libxs_registry_create,            &
      &    libxs_registry_destroy, libxs_registry_set,                   &
      &    libxs_registry_get, libxs_registry_has,                       &
